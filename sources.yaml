@@ -61,9 +61,9 @@ sources:
 
   # Product-screen and interaction reference libraries:
   # Resolve their public original URLs; native app and recorded-video capture is separate.
-  - {url: https://recent.design/app-store-screenshots, kind: library, name: Recent app screenshots}
-  - {url: https://60fps.design/, kind: library, name: 60fps}
-  - {url: https://designspells.com/, kind: library, name: Design Spells}
+  # - {url: https://recent.design/app-store-screenshots, kind: library, name: Recent app screenshots}
+  # - {url: https://60fps.design/, kind: library, name: 60fps}
+  #- {url: https://designspells.com/, kind: library, name: Design Spells}
 
 # For a bounded first trial, copy this config to sources.local.yaml and add:
 # discovery:
