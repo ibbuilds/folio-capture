@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-12",
+  "status": "reference-review-before-study-update",
+  "purpose": "Original-period UI references for human inspection; existing research and runtime unchanged.",
+  "policy": [
+    "Original design date, source publication date, image capture date and later naming date are separate.",
+    "A later rendering of an identified old software version is distinct from a modern reinterpretation.",
+    "Early technical constraints do not establish intentional brutalism, minimalism or another later movement.",
+    "An archive pointer is recorded as a pointer, not a claim that its replay was visited or complete.",
+    "Retrospective aesthetic attribution is explicit; a contemporary publication date alone does not prove it.",
+    "Concepts, graphics, fictional interfaces and production UI are separate evidence types."
+  ],
+  "specimens": [
+    {
+      "id": "apple-web-2001",
+      "name": "Apple web homepage, 2001 record",
+      "artifactDate": "2001",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/gallery/apple-2001",
+      "dateBasis": "Museum assigns 2001; preservation date differs.",
+      "referenceUrl": "https://www.webdesignmuseum.org/gallery/apple-2001",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/timeline/apple/apple-2001.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Large product scene and whitespace",
+        "Dimensional tab navigation",
+        "Compact framed product cards"
+      ],
+      "limits": "Clean organization coexists with depth; the page is not wholly flat.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "museum-dirt-1996",
+      "name": "Museum of Dirt, 1996 record",
+      "artifactDate": "1996",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/gallery/the-museum-of-dirt-1996",
+      "dateBasis": "Museum assigns 1996; a historical screenshot, not a new grunge interpretation.",
+      "referenceUrl": "https://www.webdesignmuseum.org/gallery/the-museum-of-dirt-1996",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/fullscreen/the-museum-of-dirt-1996.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Distressed headline/navigation type",
+        "Bottle/planet montage",
+        "Centered spacious structure"
+      ],
+      "limits": "Grunge details do not imply maximal density or disorder in every region.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "2advanced-v1-2000",
+      "name": "2Advanced v1, 2000 record",
+      "artifactDate": "2000",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/flash-websites/2advanced-studios-v1-2000",
+      "dateBasis": "Museum records this specific first version as 2000.",
+      "referenceUrl": "https://www.webdesignmuseum.org/flash-websites/2advanced-studios-v1-2000",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/fullscreen/2advanced-2000.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Technical labels and toolbar-like navigation",
+        "Blue layered synthetic/portrait scene",
+        "Gray dimensional framing"
+      ],
+      "limits": "Flash is the medium; the shown technical vocabulary is the visual evidence. Motion was not tested.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "eboy-web-1999",
+      "name": "eBoy, 1999 record",
+      "artifactDate": "1999",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/gallery/eboy-1999",
+      "dateBasis": "Museum records the original eBoy website in 1999.",
+      "referenceUrl": "https://www.webdesignmuseum.org/gallery/eboy-1999",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/fullscreen/eboy-1999.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Pixel-built characters and lettering",
+        "Repeating graphic texture",
+        "Recognizable navigation/link groups"
+      ],
+      "limits": "A coherent pixel world exceeds a single pixel icon; game behavior is not established.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "platinum-manual-1997",
+      "name": "Platinum Appearance control-panel figure",
+      "artifactDate": "1997-07-18",
+      "dateEvidenceUrl": "https://dev.os9.ca/techpubs/mac/HIGOS8Guide/thig-8.html",
+      "dateBasis": "Date of original vendor documentation containing the figure, not retail launch.",
+      "referenceUrl": "https://dev.os9.ca/techpubs/mac/HIGOS8Guide/thig-8.html",
+      "visualUrl": "https://dev.os9.ca/techpubs/mac/HIGOS8Guide/graphics/HIG_Intro-002.gif",
+      "artifactKind": "contemporaneous-manual",
+      "observations": [
+        "Gray relieved framing",
+        "Compact native selectors",
+        "Accent/highlight choices"
+      ],
+      "limits": "Native appearance has specific system context; generic gray styling alone is insufficient.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "mac-system-11",
+      "name": "Mac System 1.1 rendered in an archive screenshot",
+      "artifactDate": "1984",
+      "dateEvidenceUrl": "https://guidebookgallery.org/screenshots/macos11",
+      "dateBasis": "Historical version attribution; the screenshot itself was made later.",
+      "referenceUrl": "https://guidebookgallery.org/screenshots/macos11",
+      "visualUrl": "https://guidebookgallery.org/pics/gui/desktop/full/macos11.png",
+      "artifactKind": "later-rendering-of-historical-version",
+      "observations": [
+        "One-bit icons and labels",
+        "Hatched/stippled depth cues",
+        "Menus, compact controls and overlapping windows"
+      ],
+      "limits": "The displayed 2003 clock is capture context. This is not a period-created screenshot or a modern Mac-themed website.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "workbench-10",
+      "name": "Workbench 1.0 rendered in an archive screenshot",
+      "artifactDate": "1985",
+      "dateEvidenceUrl": "https://gregdonner.org/workbench/wb_10.html",
+      "dateBasis": "Original Workbench version dated by the specialist preservation history.",
+      "referenceUrl": "https://guidebookgallery.org/screenshots/amigaos10",
+      "visualUrl": "https://guidebookgallery.org/pics/gui/desktop/full/amigaos10.png",
+      "artifactKind": "later-rendering-of-historical-version",
+      "observations": [
+        "Limited blue/orange/white presentation",
+        "Bitmap labels",
+        "Outlined windows and pictorial drawers/tools"
+      ],
+      "limits": "This is a named platform reference, not a label for every blue/orange pixel design.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "win95-version",
+      "name": "Windows 95 rendered in an archive screenshot",
+      "artifactDate": "1995",
+      "dateEvidenceUrl": "https://guidebookgallery.org/screenshots/win95",
+      "dateBasis": "Original operating-system version; later archive rendering.",
+      "referenceUrl": "https://guidebookgallery.org/screenshots/win95",
+      "visualUrl": "https://guidebookgallery.org/pics/gui/desktop/full/win95.png",
+      "artifactKind": "later-rendering-of-historical-version",
+      "observations": [
+        "Raised/inset gray edges",
+        "Compact title bars and controls",
+        "Nested menus and taskbar"
+      ],
+      "limits": "Directional bevels and strong control roles differ from low-relief same-material neumorphism.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "beos-r5-version",
+      "name": "BeOS R5.0.1 PE rendered in an archive screenshot",
+      "artifactDate": "2000",
+      "dateEvidenceUrl": "https://guidebookgallery.org/screenshots/beos5",
+      "dateBasis": "R5.0.1 personal edition in the archive; not the first BeOS tab date.",
+      "referenceUrl": "https://guidebookgallery.org/screenshots/beos5",
+      "visualUrl": "https://guidebookgallery.org/pics/gui/desktop/full/beos5.png",
+      "artifactKind": "later-rendering-of-historical-version",
+      "observations": [
+        "Short active yellow tab",
+        "Compact gray controls",
+        "Pictorial desktop objects"
+      ],
+      "limits": "The R5 example does not establish the first BeOS tab's date.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "material-expressive-2025",
+      "name": "Official expressive phone UI plate",
+      "artifactDate": "2025-05-13",
+      "dateEvidenceUrl": "https://blog.google/products-and-platforms/platforms/android/material-3-expressive-android-wearos-launch/",
+      "dateBasis": "The official dated announcement contains the inspected plate.",
+      "referenceUrl": "https://blog.google/products-and-platforms/platforms/android/material-3-expressive-android-wearos-launch/",
+      "visualUrl": null,
+      "artifactKind": "contemporaneous-platform-announcement",
+      "observations": [
+        "Large timer/clock hierarchy",
+        "Colored grouped controls",
+        "Varied expressive app presentations"
+      ],
+      "limits": "Only the visible timer/message/clock part of the plate was inspected; not rollout or motion validation.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "google-web-1998",
+      "name": "Google search homepage, 1998 record",
+      "artifactDate": "1998",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/gallery/google-1998",
+      "dateBasis": "Museum year attribution; not a minimalism origin or designer-intent claim.",
+      "referenceUrl": "https://www.webdesignmuseum.org/gallery/google-1998",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/timeline/google/google-1998.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "One dominant search task",
+        "Sparse content with supporting link groups",
+        "Dimensional logo/native buttons"
+      ],
+      "limits": "Useful sparse-interface comparison. An early technical constraint does not prove deliberate later minimalism.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "nyt-web-1996",
+      "name": "New York Times web page, 1996 record",
+      "artifactDate": "1996",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/gallery/the-new-york-times-1996",
+      "dateBasis": "Museum attribution and November 1996 story dates visible in the frame.",
+      "referenceUrl": "https://www.webdesignmuseum.org/gallery/the-new-york-times-1996",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/timeline/nytimes/the-new-york-times-1996.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Newspaper masthead and rules",
+        "Ranked headline/image columns",
+        "Section navigation integrated with reading order"
+      ],
+      "limits": "Story dates do not establish the screenshot capture day. Editorial structure is directly visible.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "star-paper-1982",
+      "name": "Xerox Star desktop, figure 3",
+      "artifactDate": "1982",
+      "dateEvidenceUrl": "https://guidebookgallery.org/articles/thestaruserinterfaceanoverview/",
+      "dateBasis": "Reprinted original AFIPS 1982 paper, pp. 515–528; product introduction is separately April 1981.",
+      "referenceUrl": "https://guidebookgallery.org/articles/thestaruserinterfaceanoverview/",
+      "visualUrl": "https://guidebookgallery.org/pics/articles/thestaruserinterfaceanoverview/fig3.big.jpg",
+      "artifactKind": "contemporaneous-paper",
+      "observations": [
+        "Pictorial office objects",
+        "Monochrome bitmap framing",
+        "Open document within desktop"
+      ],
+      "limits": "This is an original-period published Star figure, not the 1989 ViewPoint successor used in the prior study.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "openlook-byte-1988",
+      "name": "OPEN LOOK, original Byte figure 1",
+      "artifactDate": "1988",
+      "dateEvidenceUrl": "https://guidebookgallery.org/articles/facetofacewithopenlook/",
+      "dateBasis": "Preserved original Byte December 1988 article with figures.",
+      "referenceUrl": "https://guidebookgallery.org/articles/facetofacewithopenlook/",
+      "visualUrl": "https://guidebookgallery.org/pics/articles/facetofacewithopenlook/fig1.big.jpg",
+      "artifactKind": "contemporaneous-paper",
+      "observations": [
+        "Rounded command controls",
+        "Window handles and nested pop-up menus",
+        "Coordinated edit/draw applications"
+      ],
+      "limits": "",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "win101-version",
+      "name": "Windows 1.01 desktop",
+      "artifactDate": "1985",
+      "dateEvidenceUrl": "https://news.microsoft.com/de-de/30jahrewindows/",
+      "dateBasis": "Vendor history anchors Windows 1.x in 1985; archive identifies version 1.01.",
+      "referenceUrl": "https://guidebookgallery.org/screenshots/win101",
+      "visualUrl": "https://guidebookgallery.org/pics/gui/desktop/full/win101.png",
+      "artifactKind": "later-rendering-of-historical-version",
+      "observations": [
+        "Tiled application regions",
+        "Text-cell file listing",
+        "Strong limited-color menu structure"
+      ],
+      "limits": "On-screen 2003 date belongs to the later capture. Archive and vendor disagree about an exact release day, so only year is used.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "aqua-public-beta",
+      "name": "Aqua in Mac OS X Public Beta",
+      "artifactDate": "2000",
+      "dateEvidenceUrl": "https://guidebookgallery.org/guis/macos/macosx/",
+      "dateBasis": "Archive identifies the September 2000 Public Beta; January 2000 announcement is a separate event.",
+      "referenceUrl": "https://guidebookgallery.org/screenshots/macosxpb/",
+      "visualUrl": "https://guidebookgallery.org/pics/gui/desktop/full/macosxpb.png",
+      "artifactKind": "later-rendering-of-historical-version",
+      "observations": [
+        "Luminous blue controls",
+        "Striped window surfaces",
+        "Dimensional icons and player controls"
+      ],
+      "limits": "Original-version interface, captured later. Do not substitute a current Aqua-inspired website.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "oxygen-release-2008",
+      "name": "Oxygen / KDE 4.0 desktop",
+      "artifactDate": "2008-01-11",
+      "dateEvidenceUrl": "https://kde.org/announcements/4/4.0/",
+      "dateBasis": "Project release announcement and its original visual-guide chapter.",
+      "referenceUrl": "https://kde.org/announcements/4/4.0/desktop",
+      "visualUrl": "https://kde.org/announcements/4/4.0/desktop.png",
+      "artifactKind": "contemporaneous-platform-announcement",
+      "observations": [
+        "Dimensional native controls",
+        "Dark framed command dialog",
+        "Glossy panel and coordinated icons"
+      ],
+      "limits": "",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "adwaita-preview-2011",
+      "name": "Adwaita 3.0 file-manager preview",
+      "artifactDate": "2011-03-09",
+      "dateEvidenceUrl": "https://blogs.gnome.org/cosimoc/2011/03/09/adwaita-3-0-coolness/",
+      "dateBasis": "Maintainer post and screenshot published before the April GNOME 3.0 release.",
+      "referenceUrl": "https://blogs.gnome.org/cosimoc/2011/03/09/adwaita-3-0-coolness/",
+      "visualUrl": "https://blogs.gnome.org/cosimoc/files/2011/03/scr1.png",
+      "artifactKind": "contemporaneous-creator-post",
+      "observations": [
+        "Grouped utility navigation",
+        "Subtle relief in breadcrumb controls",
+        "Clear blue selection states"
+      ],
+      "limits": "This preview is not the 2021 Libadwaita redesign.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "breeze-release-2014",
+      "name": "Breeze / Plasma 5.0 launch plate",
+      "artifactDate": "2014-07-15",
+      "dateEvidenceUrl": "https://kde.org/announcements/plasma/5/5.0/",
+      "dateBasis": "Screenshot published with the project release announcement.",
+      "referenceUrl": "https://kde.org/announcements/plasma/5/5.0/",
+      "visualUrl": "https://kde.org/announcements/plasma/5/5.0/screenshots/desktop.png",
+      "artifactKind": "contemporaneous-platform-announcement",
+      "observations": [
+        "Simplified panel/navigation iconography",
+        "Clear task grouping",
+        "Light native surfaces with selective depth"
+      ],
+      "limits": "The plate contains development/alpha application context. The article says migration to Breeze is gradual; not every application is claimed to use final Breeze.",
+      "archivePointer": null,
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "planet-1996",
+      "name": "The Planet website",
+      "artifactDate": "1996",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/exhibitions/the-planet-1996",
+      "dateBasis": "Museum assigns 1996 and links an indexed December 1996 Wayback capture.",
+      "referenceUrl": "https://www.webdesignmuseum.org/exhibitions/the-planet-1996",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/fullscreen/the-planet-1996.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Fluid rounded navigation bands",
+        "Saturated orange/lime palette",
+        "Playful synthetic mascot"
+      ],
+      "limits": "Retrospective museum Y2K attribution. This specimen does not show every metallic-futurist trait.",
+      "archivePointer": "https://web.archive.org/web/19961222034800/http://www.planet.dk/",
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "spice-world-1998",
+      "name": "Spice World: The Bridge",
+      "artifactDate": "1998",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/exhibitions/spice-world-1998",
+      "dateBasis": "Museum assigns 1998 and links an indexed July 1998 Wayback capture.",
+      "referenceUrl": "https://www.webdesignmuseum.org/exhibitions/spice-world-1998",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/fullscreen/spice-world-1998.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Space-station navigation metaphor",
+        "Translucent synthetic navigation world",
+        "Technical diagram motifs with pop photography"
+      ],
+      "limits": "The label is retrospective. Only the inspected static page supports visual claims.",
+      "archivePointer": "https://web.archive.org/web/19980709234844/http://c3.vmg.co.uk/spicegirls/spiceworld/",
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "hieroglyphics-2000",
+      "name": "Hieroglyphics website",
+      "artifactDate": "2000",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/exhibitions/hieroglyphics-in-2000",
+      "dateBasis": "Museum assigns 2000 and links an October 2000 indexed capture.",
+      "referenceUrl": "https://www.webdesignmuseum.org/exhibitions/hieroglyphics-in-2000",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/fullscreen/2000/hieroglyphics-2000.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Graphic checker pattern",
+        "Character-led header",
+        "Compact music/news composition"
+      ],
+      "limits": "Museum includes it in Y2K, but its visible grammar is comic/pop rather than chrome futurism. Retain as a boundary comparison, not a canonical futuristic positive.",
+      "archivePointer": "https://web.archive.org/web/20001019030704/http://www.hieroglyphics.com/",
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    },
+    {
+      "id": "depthcore-2002",
+      "name": "depthCORE: Impulse entry screen",
+      "artifactDate": "2002",
+      "dateEvidenceUrl": "https://www.webdesignmuseum.org/exhibitions/depthcore-2002",
+      "dateBasis": "Museum assigns 2002 and links an October 2002 indexed capture.",
+      "referenceUrl": "https://www.webdesignmuseum.org/exhibitions/depthcore-2002",
+      "visualUrl": "https://www.webdesignmuseum.org/uploaded/fullscreen/depthcore-2002.png",
+      "artifactKind": "archived-webpage",
+      "observations": [
+        "Engineered abstract depth",
+        "Radial technical notation",
+        "Scene-led entry control"
+      ],
+      "limits": "Specific inspected frame in the retrospective Metalheart collection; not every depthCORE edition inherits the attribution.",
+      "archivePointer": "https://web.archive.org/web/20021017070157/http://depthcore.com/",
+      "visualInspection": {
+        "reviewed": true,
+        "reviewedOn": "2026-10-12",
+        "scope": "published static frame; no interaction or full-site claims"
+      }
+    }
+  ]
+}
